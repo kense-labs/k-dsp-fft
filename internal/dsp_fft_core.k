@@ -1,4 +1,4 @@
-namespace core;
+namespace dsp_fft_core;
 
 import std;
 

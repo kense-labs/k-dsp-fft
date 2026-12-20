@@ -1,7 +1,7 @@
 namespace dsp_fft;
 
 import std;
-import .internal.core;
+import .internal.dsp_fft_core;
 
 struct FftResult {
     ok:          bool = false,
@@ -20,7 +20,7 @@ fn fft_diagnostic(rc: i64) -> const u8[:] {
 
 fn transform(samples: const i64[:]) -> FftResult {
     let n = samples.len;
-    if !core::is_pow2(n) || n < 2 || n > 1024 {
+    if !dsp_fft_core::is_pow2(n) || n < 2 || n > 1024 {
         return FftResult { ok: false, rc: 1, .. };
     }
     var dc:     i64 = 0;
