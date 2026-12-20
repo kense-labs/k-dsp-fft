@@ -14,5 +14,8 @@ fn main() {
     let alt: i64[4] = [5, -5, 5, -5];
     let r2 = dsp_fft::transform(alt[..]);
     assert(r2.ok && r2.dc_bin == 0 && r2.nyquist_bin == 20);
+    assert(dsp_fft::fft_diagnostic(0) == "ok");
+    assert(dsp_fft::fft_diagnostic(1) == "window_length_not_power_of_two");
+    assert(dsp_fft::fft_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
