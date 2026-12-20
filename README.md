@@ -1,6 +1,6 @@
 # k-dsp-fft
 
-K1561 · 快速傅里叶变换 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1561 · 快速傅里叶变换 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 快速傅里叶变换(FFT)基-2 频谱分析器，校验 2 的幂窗口长度，精确计算直流分量 X[0]、奈奎斯特分量 X[N/2] 与总能量。
 
@@ -11,7 +11,7 @@ K1561 · 快速傅里叶变换 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import dsp_fft;`：
 
 ```sh
-k add kense-labs/k-dsp-fft --version "^0.1.0"
+k add kense-labs/k-dsp-fft --version "^0.1.1"
 k lock
 k audit
 ```
