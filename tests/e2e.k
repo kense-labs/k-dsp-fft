@@ -17,5 +17,8 @@ fn main() {
     assert(dsp_fft::fft_diagnostic(0) == "ok");
     assert(dsp_fft::fft_diagnostic(1) == "window_length_not_power_of_two");
     assert(dsp_fft::fft_diagnostic(99) == "unknown_error");
+    let p2: i64[2] = [3, 1];
+    let r3 = dsp_fft::transform(p2[..]);
+    assert(r3.ok && r3.dc_bin == 4 && r3.nyquist_bin == 2 && r3.energy == 10);
     print("E2E OK");
 }
